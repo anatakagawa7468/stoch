@@ -10,7 +10,7 @@ TOKEN = "8523703200:AAEDAZj8zVabUZGJutH8Ayh_jHi9rgdolPs"
 CHAT_ID = "6332884244"
 
 SYMBOL = "BTC/USDT:USDT"
-TIMEFRAME = "4h"
+TIMEFRAME = "1h"
 
 exchange = ccxt.bitget({
     "options": {
@@ -78,7 +78,7 @@ async def check_market():
                 now = datetime.now(wib).strftime("%H:%M WIB")
 
                 message = f"""
-🚨 BTCUSDT FUTURES | H4
+🚨 BTCUSDT FUTURES | H1
 
 Signal : {signal}
 Close  : {price}
